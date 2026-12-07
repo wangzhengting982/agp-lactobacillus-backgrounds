@@ -1,0 +1,7 @@
+-r methods/requirements.txt
+matplotlib==3.10.6
+reportlab==4.4.9
+biopython==1.87
+lxml==5.3.0
+pypdfium2>=4,<6
+Pillow>=10
